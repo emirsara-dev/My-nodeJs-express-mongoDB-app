@@ -29,16 +29,16 @@ npm run dev
 
 ## What's included
 app.js => main server / entry point. 
-GitHub
+
 
 package.json => project metadata and dependencies. 
-GitHub
+
 
 server/ => server-side modules (routes, controllers, etc.). 
-GitHub
+
 
 views/ => EJS templates (server-rendered pages). 
-GitHub
+
 
 public/ => static assets (CSS, images, client JS).
 
